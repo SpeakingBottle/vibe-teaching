@@ -9,9 +9,9 @@ A cross-agent, hands-on teaching skill: the AI doesn't just lecture, and it does
 ## How it works
 
 1. **Interview**: Prefer the current agent's structured questioning/option mechanism to learn what you want to learn, why, your relevant background, and the small project you'd like to build. Fall back to natural conversation when no such mechanism exists. No quizzes, no forms.
-2. **Plan**: Propose an outline split into **Core lessons** and **Advanced lessons**, and write it to `AGENTS.md` in the project root once you confirm. The number of lessons follows the actual needs. Advanced lessons are offered as electives after all core lessons are finished.
+2. **Plan**: Propose an outline split into **Core lessons** and **Advanced lessons**, and write it to `AGENTS.md` in the project root once you confirm. Core lessons are organized around working project milestones, not one grammar point per lesson. Advanced lessons are listed as a title and a one-line payoff; details are worked out only when you pick one. The number of lessons follows the actual needs, and advanced lessons are offered as electives after all core lessons are finished.
 3. **Lesson loop**: `Explain → Practice → Review → Run and verify`.
-   - The AI explains just enough of one concept, walks through a demo with line-by-line commentary, and assigns a similar-but-different exercise. By default, you write the exercise code yourself.
+   - The AI explains only what you need for this hands-on step, walks through a minimal demo with line-by-line commentary, and hands over as soon as the idea is clear. When a lesson has several steps, it may explain one step and let you try it before explaining the next. Explanations stay clear and complete: what gets cut is side trails and repetition, not the reasoning you need. The exercise is similar but different, and by default you write the code yourself.
    - The AI reads your real code and points out what's right, what needs fixing, and what could be improved.
    - You start the project and verify it yourself: curl for APIs, real interaction and screenshots for UIs, and a suitable verification method for every other kind of technology.
    - If you ask for the answer, want to skip a step, or want the AI to write it for you, it follows your lead and records how the lesson was completed truthfully.
