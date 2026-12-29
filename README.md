@@ -1,5 +1,7 @@
 # vibe-teaching
 
+[English](README_en.md) | 中文
+
 一个跨 Agent 的动手式教学 skill：AI 不只讲，也不替你写完，而是带你用一个小项目把一项技术真正用起来。
 
 > 当前在 `C:\Users\Deki\Desktop\vibe-teaching` 中开发，尚未安装到任何 Agent。
@@ -22,6 +24,8 @@
 ```
 vibe-teaching/
 ├── SKILL.md                          # 入口：教学基调、两种入口、完整流程
+├── README.md                         # 中文说明
+├── README_en.md                      # 英文说明
 ├── references/
 │   ├── interview.md                  # 访谈与项目选题
 │   ├── coaching.md                   # 大纲设计、每课各步细则
