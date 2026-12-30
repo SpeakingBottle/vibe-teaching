@@ -42,3 +42,7 @@ vibe-teaching/
 ## Usage
 
 Not installed yet. To install, place the whole `vibe-teaching/` directory into your agent's skills directory; see that agent's documentation for the exact location. Then tell a fresh agent "teach me <technology>" or explicitly invoke `vibe-teaching`. It will create and maintain `AGENTS.md` and `Teaching-Notes.md` inside your project.
+
+## License
+
+[MIT License](LICENSE) © 2026 SpeakingBottle

@@ -42,3 +42,7 @@ vibe-teaching/
 ## 使用
 
 目前未安装。安装时把整个 `vibe-teaching/` 目录放进所用 Agent 的 skills 目录即可；不同 Agent 的安装位置以其文档为准。之后对新 Agent 说“教我某项技术”或显式调用 `vibe-teaching`，它会在你的项目里创建并维护 `AGENTS.md` 与 `Teaching-Notes.md`。
+
+## 许可证
+
+[MIT License](LICENSE) © 2026 SpeakingBottle
