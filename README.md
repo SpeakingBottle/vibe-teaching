@@ -33,7 +33,7 @@ vibe-teaching/
 │   └── notes.md                      # 纪要结构、Mermaid 图示与截图规范
 └── assets/
     ├── AGENTS.template.md            # 教学约定 + 大纲 + 进度
-    ├── Teaching-Notes.template.md    # 纪要文件开头与课程地图
+    ├── Teaching-Notes.template.md    # 纪要文件头部
     └── lesson-note.template.md       # 单课纪要区块
 ```
 

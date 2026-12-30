@@ -77,5 +77,5 @@ description: 通过带学员亲手做一个小项目来教一项技术（vibe-te
 - `references/verification.md` — 常见技术的验收方式
 - `references/notes.md` — 纪要要求、图示与截图规范、真实性
 - `assets/AGENTS.template.md` — `AGENTS.md` 模板
-- `assets/Teaching-Notes.template.md` — 纪要文件的开头与课程地图
+- `assets/Teaching-Notes.template.md` — 纪要文件的头部
 - `assets/lesson-note.template.md` — 单课纪要区块模板

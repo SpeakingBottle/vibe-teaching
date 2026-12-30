@@ -33,7 +33,7 @@ vibe-teaching/
 │   └── notes.md                      # Note requirements, diagrams, screenshots and honesty rules
 └── assets/
     ├── AGENTS.template.md            # Teaching agreement + syllabus + progress
-    ├── Teaching-Notes.template.md    # Notes header and course map
+    ├── Teaching-Notes.template.md    # Notes file header
     └── lesson-note.template.md       # Single-lesson notes block
 ```
 
